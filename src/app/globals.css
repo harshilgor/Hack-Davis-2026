@@ -1,0 +1,184 @@
+@import "tailwindcss";
+@import "@heroui/styles";
+
+:root,
+.dark,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --background: oklch(0 0 0);
+  --foreground: oklch(1 0 0);
+  --surface: oklch(0.06 0 0);
+  --surface-foreground: oklch(0.95 0 0);
+  --surface-secondary: oklch(0.04 0 0);
+  --border: oklch(0.22 0 0);
+  --muted: oklch(0.45 0 0);
+  --muted-foreground: oklch(0.65 0 0);
+  --accent: oklch(1 0 0);
+  --accent-foreground: oklch(0 0 0);
+  --field: oklch(0 0 0);
+  --field-foreground: oklch(1 0 0);
+  --field-border: oklch(0.22 0 0);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-border: var(--border);
+  --color-surface: var(--surface);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-gray-dim: oklch(0.4 0 0);
+  --color-gray-mid: oklch(0.6 0 0);
+  --color-gray-light: oklch(0.8 0 0);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #000000;
+  color: #ffffff;
+}
+
+@layer components {
+  .button--primary {
+    background: #ffffff !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+  }
+  .button--primary:hover,
+  .button--primary[data-hovered="true"] {
+    background: #e0e0e0 !important;
+  }
+
+  .button--secondary,
+  .button--tertiary {
+    box-shadow: none !important;
+  }
+
+  .button--outline {
+    border-color: #555 !important;
+    color: #999 !important;
+    box-shadow: none !important;
+  }
+  .button--outline:hover,
+  .button--outline[data-hovered="true"] {
+    border-color: #fff !important;
+    color: #fff !important;
+  }
+
+  .button--ghost {
+    color: #999 !important;
+    box-shadow: none !important;
+  }
+  .button--ghost:hover,
+  .button--ghost[data-hovered="true"] {
+    color: #fff !important;
+    background: transparent !important;
+  }
+
+  .select__trigger {
+    background: #000 !important;
+    border: 1px solid #333 !important;
+    box-shadow: none !important;
+  }
+  .select__popover {
+    background: #111 !important;
+    border: 1px solid #333 !important;
+    box-shadow: none !important;
+  }
+
+  .modal__backdrop--opaque {
+    background: rgba(0, 0, 0, 0.85) !important;
+  }
+  .modal__dialog {
+    background: #000 !important;
+    border: 1px solid #fff !important;
+    box-shadow: none !important;
+  }
+
+  .table-root {
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+  .table__header {
+    background: transparent !important;
+  }
+  .table__column {
+    border-bottom: 1px solid #333 !important;
+  }
+  .table__row {
+    border-bottom: 1px solid #333 !important;
+    background: transparent !important;
+  }
+  .table__row:hover,
+  .table__row[data-hovered="true"] {
+    background: rgba(255, 255, 255, 0.03) !important;
+  }
+
+  .card {
+    background: #000 !important;
+    border: 1px solid #333 !important;
+    box-shadow: none !important;
+  }
+  .card:hover,
+  .card[data-hovered="true"] {
+    border-color: #555 !important;
+  }
+
+  .input {
+    background: #000 !important;
+    border: 1px solid #333 !important;
+    color: #fff !important;
+    box-shadow: none !important;
+  }
+  .input:focus,
+  .input[data-focused="true"] {
+    border-color: #555 !important;
+  }
+  .input::placeholder {
+    color: #666 !important;
+  }
+
+  .textarea {
+    background: #000 !important;
+    border: 1px solid #555 !important;
+    color: #fff !important;
+    box-shadow: none !important;
+  }
+  .textarea:focus,
+  .textarea[data-focused="true"] {
+    border-color: #777 !important;
+  }
+  .textarea::placeholder {
+    color: #666 !important;
+  }
+
+  .separator {
+    background: #222 !important;
+  }
+
+  .tabs__tab[aria-selected="true"] {
+    color: #fff !important;
+  }
+
+  .label {
+    color: #999 !important;
+    font-weight: 400 !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #000;
+}
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 3px;
+}
